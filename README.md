@@ -2,7 +2,7 @@
 
 An AI for your own Windows PC. It remembers what you tell it, learns from its mistakes and improves its own code. Each change is tested, and then waits for your OK.
 
-**[See what it does](https://aicoria.github.io/)**
+**[See what it does](https://aicoria.github.io/)**, also in [Español](https://aicoria.github.io/es/), [Français](https://aicoria.github.io/fr/), [Deutsch](https://aicoria.github.io/de/), [Português](https://aicoria.github.io/pt/) and [简体中文](https://aicoria.github.io/zh/). The app speaks these languages too.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://aicoria.github.io/pictures/apple-light-1200.webp">
@@ -13,9 +13,9 @@ An AI for your own Windows PC. It remembers what you tell it, learns from its mi
 
 | | |
 |---|---|
-| [**With the preinstalled AIs**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe) | 109 MB. The first time you open it, it downloads the AI that fits your PC, a small one for its memory, and everything for voice, pictures and code: 7 to 35 GB. |
-| [**Without the preinstalled AIs**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe) | 109 MB. Pick an AI yourself, use the Ollama that you have, or connect an AI in the cloud. |
-| [**Without them, but with the memory AI**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe) | 109 MB. The same, and the first time you open it, it downloads the small AI that finds the right memories: 0.7 GB. An AI that you pick in the app brings it along anyway, so this is for AIs in the cloud and for your own Ollama. |
+| [**With the preinstalled AIs**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe) | 110 MB. The first time you open it, it downloads the AI that fits your PC, a small one for its memory, and everything for voice, pictures and code: 7 to 35 GB. |
+| [**Without the preinstalled AIs**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe) | 110 MB. Pick an AI yourself, use the Ollama that you have, or connect an AI in the cloud. |
+| [**Without them, but with the memory AI**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe) | 110 MB. The same, and the first time you open it, it downloads the small AI that finds the right memories: 0.7 GB. An AI that you pick in the app brings it along anyway, so this is for AIs in the cloud and for your own Ollama. |
 
 For Windows 11, 64-bit. Alcor isn't signed with a paid certificate, so Windows warns about it. The [website](https://aicoria.github.io/#download) says what to do then, and how to check that your download is the real one.
 
