@@ -4,7 +4,10 @@ An AI for your own Windows PC. It remembers what you tell it, learns from its mi
 
 **[See what it does](https://aicoria.github.io/)**
 
-![Alcor answers what can be seen with binoculars on a winter evening](https://aicoria.github.io/pictures/apple-dark-1200.webp)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://aicoria.github.io/pictures/apple-light-1200.webp">
+  <img src="https://aicoria.github.io/pictures/apple-dark-1200.webp" alt="Alcor answers what can be seen with binoculars on a winter evening">
+</picture>
 
 ## Download
 
@@ -15,7 +18,7 @@ An AI for your own Windows PC. It remembers what you tell it, learns from its mi
 
 For Windows 11, 64-bit. Alcor isn't signed with a paid certificate, so Windows warns about it. The [website](https://aicoria.github.io/#download) says what to do then, and how to check that your download is the real one.
 
-Alcor tells you when there is a new version, and installs it with one click.
+Alcor gets new versions by itself. They are there the next time you start it.
 
 ## Good to know
 
