@@ -2,6 +2,8 @@
 
 An AI for your own Windows PC. It remembers what you tell it, learns from its mistakes and improves its own code. Each change is tested, and then waits for your OK.
 
+It also writes and runs code, reads papers, watches videos from most sites, and has editors for video and 3D models that you and the AI use together.
+
 **[See what it does](https://aicoria.github.io/)**, also in [Español](https://aicoria.github.io/es/), [Français](https://aicoria.github.io/fr/), [Deutsch](https://aicoria.github.io/de/), [Português](https://aicoria.github.io/pt/) and [简体中文](https://aicoria.github.io/zh/). The app speaks these languages too.
 
 <picture>
