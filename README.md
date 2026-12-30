@@ -18,8 +18,10 @@ It also writes and runs code, reads papers, watches videos from most sites, and 
 | [**With the preinstalled AIs**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe) | 117 MB. The first time you open it, it downloads the AI that fits your PC, a small one for its memory, and everything for voice, pictures and code: 7 to 35 GB. |
 | [**Without the preinstalled AIs**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe) | 117 MB. Pick an AI yourself, use the Ollama that you have, or connect an AI in the cloud. |
 | [**Without them, but with the memory AI**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe) | 117 MB. The same, and the first time you open it, it downloads the small AI that finds the right memories: 0.7 GB. An AI that you pick in the app brings it along anyway, so this is for AIs in the cloud and for your own Ollama. |
+| [**Alcor Studio, only the editors**](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe) | 117 MB. For everybody who already has an AI: the editors for games, photos, video, 3D and music. |
+| [**Linux and Mac, as a beta**](https://aicoria.github.io/#others) | [Ubuntu and Debian](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.deb), [other kinds of Linux](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.tar.gz), [Mac with an Apple chip](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac.dmg), [Mac with an Intel chip](https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac-intel.dmg). They have all editors, and you can connect your own AI. |
 
-For Windows 11, 64-bit. Alcor isn't signed with a paid certificate, so Windows warns about it. The [website](https://aicoria.github.io/#download) says what to do then, and how to check that your download is the real one.
+The setups are for Windows 11, 64-bit. Alcor isn't signed with a paid certificate, so Windows, a Mac or your browser may warn about it. The [website](https://aicoria.github.io/#warnings) says what to do then, and how to check that your download is the real one.
 
 Alcor gets new versions by itself. They are there the next time you start it.
 
